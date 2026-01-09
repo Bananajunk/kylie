@@ -1,6 +1,6 @@
-import { ActivityType } from 'discord.js';
+import { ActivityType, Events } from "discord.js";
 
-export const name = 'ready';
+export const name = Events.ClientReady;
 export const once = true;
 
 export async function execute(client) {
@@ -13,10 +13,10 @@ export async function execute(client) {
   client.user.setPresence({
     activities: [
       {
-        name: '@me for help!',
+        name: "@me for help!",
         type: ActivityType.Listening,
       },
     ],
-    status: 'online',
+    status: "online",
   });
 }
